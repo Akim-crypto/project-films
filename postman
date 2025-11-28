@@ -1,0 +1,17 @@
+1. Создать фильм (POST /movies)
+Postman:
+
+Method: POST
+
+URL: http://localhost:5000/movies
+
+Body: raw, JSON
+
+json
+{
+  "title": "Для примера",
+  "description": "Описание нового фильма",
+  "poster_url": "https://example.com/poster.jpg"
+}
+
+
